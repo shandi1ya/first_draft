@@ -1,18 +1,10 @@
-# First Draft — Concept Product & Web Design
+# First Draft · Packaging and interactive storefront
 
-**First Draft** is a fictional organic sparkling juice brand sold in 330ml cans, in four flavours: Apple, Peach, Guava and Pineapple. This repo holds the brand and e-commerce website I designed to go with the can packaging.
+I designed the packaging for a sparkling juice concept, then built a storefront around the labels. Switch between Apple, Peach, Guava and Pineapple to see the 3D can and the page palette change together.
 
-> Concept project by **Amritanshu**. Product, packaging and web design.
+[Explore the Three.js can model](can3d.js) · [Run locally](#run-locally)
 
-**Live site:** _add your Vercel link here_
-
----
-
-## About the project
-
-The brief I set myself: design a juice brand from the can outward, then build a website that feels like the packaging. The site's type, colour and layout all come from the can labels, so the product and the page read as one system.
-
-### Design language
+## Design language
 - **Type:** Antonio (headlines), Pathway Gothic One (body), Taken by Vultures (script accents), matching the can.
 - **Colour:** each flavour has its own palette. The page background and accents shift as you switch flavours.
 - **Structure:** a white page framed by a black floating pill nav and a black footer, with editorial numbering ("No. 01", "No. 02"…) that echoes the label.
