@@ -2,7 +2,7 @@
 
 I designed the packaging for a sparkling juice concept, then built a storefront around the labels. Switch between Apple, Peach, Guava and Pineapple to see the 3D can and the page palette change together.
 
-[Explore the Three.js can model](can3d.js) · [Run locally](#run-locally)
+[Try the flavour switcher](https://firstdraft-eta.vercel.app/#drafts) · [Explore the Three.js can model](can3d.js) · [Run locally](#run-locally)
 
 ## Design language
 - **Type:** Antonio (headlines), Pathway Gothic One (body), Taken by Vultures (script accents), matching the can.
